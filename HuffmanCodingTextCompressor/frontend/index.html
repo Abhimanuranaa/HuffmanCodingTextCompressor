@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | HCTC - Huffman Coding Text Compressor</title>
+<meta name="description" content="Compress Text. Save Space. Preserve Data. Huffman Coding powered by a Java backend.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<nav class="landing-nav">
+  <a class="brand" href="index.html" style="padding:0"><div class="logo">HCTC</div><div><b>Huffman Coding</b><small>Text Compressor</small></div></a>
+  <div class="links"><a href="#features">Features</a><a href="dashboard.html">Dashboard</a><a class="btn btn-primary btn-sm" href="compressor.html">Start Compressing</a></div>
+</nav>
+<header class="band hero">
+  <div class="reveal">
+    <div class="tagline"><span data-ico="zap" data-size="15"></span> Compress Text. Save Space. Preserve Data.</div>
+    <h1>Compress Your Text, <span>The Smarter Way.</span></h1>
+    <p class="lead">Huffman coding gives frequent characters short binary codes and rare ones long codes, shrinking text without losing a single character. Every step runs in real Java on the backend.</p>
+    <div class="actions" style="margin:0"><a class="btn btn-primary btn-lg" href="compressor.html"><span data-ico="compress"></span> Start Compressing</a><a class="btn btn-ghost btn-lg" href="#how">Learn More</a></div>
+  </div>
+  <div class="glass hero-card reveal" style="animation-delay:.15s">
+    <div class="card-head"><h3>Live from the Java backend</h3><div class="spacer"></div><span class="pill" id="heroPill"><span class="dot"></span><span>connecting</span></span></div>
+    <p class="muted" style="font-size:.85rem;margin-bottom:8px">Huffman codes for the text <b class="mono">abracadabra</b></p>
+    <div id="heroDemo"><div class="empty"><div class="spin" style="margin:auto"></div></div></div>
+  </div>
+</header>
+<section class="band" id="features"><div class="section-title"><h2>Everything you need to compress text</h2><p class="muted">A complete toolkit, from the algorithm to the analytics.</p></div><div class="features"><div class="glass feature"><div class="ic" data-ico="compress"></div><h3>Real Huffman compression</h3><p>Frequencies, PriorityQueue, tree and bit-packing implemented from scratch in Java.</p></div><div class="glass feature"><div class="ic" data-ico="shield"></div><h3>Lossless and Unicode-safe</h3><p>Emoji, Hindi, Chinese and special characters restore exactly as written.</p></div><div class="glass feature"><div class="ic" data-ico="tree"></div><h3>Interactive tree visualizer</h3><p>Watch the Huffman tree form, with 0 and 1 edges and path tracing.</p></div><div class="glass feature"><div class="ic" data-ico="database"></div><h3>Self-contained files</h3><p>Each .hctc file carries its own metadata, so it decompresses anywhere.</p></div><div class="glass feature"><div class="ic" data-ico="cpu"></div><h3>Multithreaded backend</h3><p>Each job runs on its own worker thread with a synchronized shared history.</p></div><div class="glass feature"><div class="ic" data-ico="chart"></div><h3>Live analytics</h3><p>Dashboard charts and statistics computed from your real compression history.</p></div></div></section>
+<footer class="footer"><div class="cols">
+  <div><div class="brand" style="padding:0 0 12px"><div class="logo">HCTC</div><div><b>Huffman Coding Text Compressor</b><small>Compress Text. Save Space. Preserve Data.</small></div></div><p class="muted" style="font-size:.88rem;max-width:380px">Lossless text compression built with HTML, CSS, JavaScript and core Java.</p></div>
+  <div><h4>Application</h4><a href="dashboard.html">Dashboard</a><a href="compressor.html">Text Compressor</a><a href="decompressor.html">Text Decompressor</a><a href="visualizer.html">Tree Visualizer</a></div>
+  <div><h4>Explore</h4><a href="history.html">Compression History</a><a href="#features">Features</a></div>
+</div><div class="copy">&copy; 2026 HCTC - Huffman Coding Text Compressor. BTech CSE Project.</div></footer>
+<div id="toasts"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

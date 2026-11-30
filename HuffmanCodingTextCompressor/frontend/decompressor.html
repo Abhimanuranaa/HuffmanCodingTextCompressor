@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Text Decompressor | HCTC - Huffman Coding Text Compressor</title>
+
+<meta name="description" content="Compress Text. Save Space. Preserve Data. Huffman Coding powered by a Java backend.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-page="decompressor">
+
+<div class="app">
+
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <div class="main">
+
+    <header class="topbar" id="topbar"></header>
+
+    <main class="content">
+
+      <section>
+
+        <div class="glass card">
+
+          <div class="card-head">
+            <h2>Upload Compressed File</h2>
+          </div>
+
+          <label class="drop" id="drop" for="cfile">
+
+            <div class="big" data-ico="upload" data-size="26"></div>
+
+            <b>Drop a .hctc file here or click to browse</b>
+
+            <span class="muted" id="cfileName">
+              Files created by the Text Compressor page
+            </span>
+
+          </label>
+
+          <input type="file" id="cfile" accept=".hctc" hidden>
+
+          <div class="actions">
+
+            <span class="status" id="decStatus">
+              <span class="dot"></span>
+              Waiting for a file
+            </span>
+
+            <div class="spacer"></div>
+
+            <button class="btn btn-primary" id="btnDecompress" disabled>
+              <span data-ico="expand"></span>
+              Decompress
+            </button>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <section id="decResult" class="glass card" style="margin-top:22px" hidden>
+
+        <div class="card-head">
+
+          <h2>Restored Original Text</h2>
+
+          <div class="spacer"></div>
+
+          <button class="btn btn-ghost btn-sm" id="btnCopy">
+            <span data-ico="copy"></span>
+            Copy
+          </button>
+
+          <button class="btn btn-primary btn-sm" id="btnDownload">
+            <span data-ico="download"></span>
+            Download .txt
+          </button>
+
+        </div>
+
+        <div class="tiles" id="decTiles" style="margin-bottom:16px"></div>
+
+        <textarea id="restored" readonly></textarea>
+
+      </section>
+
+    </main>
+
+  </div>
+
+</div>
+
+<div id="toasts"></div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

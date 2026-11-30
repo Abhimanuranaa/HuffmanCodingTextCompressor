@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Text Compressor | HCTC - Huffman Coding Text Compressor</title>
+<meta name="description" content="Compress Text. Save Space. Preserve Data. Huffman Coding powered by a Java backend.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="compressor">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+
+<section class="grid-2">
+  <div class="glass card">
+    <div class="card-head"><h2>Input Text</h2><div class="spacer"></div><span class="muted mono" id="charCount">Original length: 0 characters</span></div>
+    <textarea id="inputText" placeholder="Type or paste your text here, or upload a .txt file..." spellcheck="false"></textarea>
+    <div class="actions">
+      <label class="btn btn-ghost" for="fileInput"><span data-ico="upload"></span> Upload .txt</label>
+      <input type="file" id="fileInput" accept=".txt,text/plain" hidden>
+      <span class="muted" id="fileLabel"></span>
+      <div class="spacer"></div>
+      <button class="btn btn-ghost btn-danger" id="btnClear"><span data-ico="trash"></span> Clear Text</button>
+      <button class="btn btn-primary" id="btnCompress"><span data-ico="compress"></span> Compress Text</button>
+    </div>
+  </div>
+  <div class="glass card" id="summary">
+    <div class="empty"><span data-ico="layers" data-size="40"></span><p>Your compression summary will appear here.<br>Huffman coding runs on the Java backend.</p></div>
+  </div>
+</section>
+<section id="results" class="stack" style="margin-top:22px" hidden></section>
+    </main>
+  </div>
+</div>
+<div id="toasts"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

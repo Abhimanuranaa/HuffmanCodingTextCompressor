@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huffman Tree Visualizer | HCTC - Huffman Coding Text Compressor</title>
+<meta name="description" content="Compress Text. Save Space. Preserve Data. Huffman Coding powered by a Java backend.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="visualizer">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+
+<section class="glass card">
+  <div class="card-head"><h2>Build a Huffman Tree</h2><span class="muted">Type any text and the Java backend builds the tree</span></div>
+  <div class="actions" style="margin:0">
+    <input class="input" id="vizText" style="flex:1" placeholder="Try: abracadabra" value="abracadabra" spellcheck="false">
+    <button class="btn btn-ghost" id="btnSample"><span data-ico="refresh"></span> Sample</button>
+    <button class="btn btn-primary" id="btnBuild"><span data-ico="tree"></span> Build Tree</button>
+  </div>
+</section>
+<section id="vizOut" class="stack" style="margin-top:22px" hidden>
+  <div class="tiles" id="vizTiles"></div>
+  <div class="glass card">
+    <div class="card-head"><h2>Huffman Tree</h2><div class="spacer"></div>
+      <div class="legend" style="margin:0"><span><i style="background:var(--cy)"></i>Left edge = 0</span><span><i style="background:var(--pk)"></i>Right edge = 1</span><span><i style="background:var(--p2)"></i>Leaf = character</span><span><i style="background:#1a2150;border:1px solid #6366f1"></i>Parent = sum</span></div></div>
+    <div class="code-banner" id="codeBanner" style="margin-bottom:14px">Hover over a leaf node to trace its path from the root.</div>
+    <div class="tree-box" id="treeBox"></div>
+  </div>
+  <div class="glass card"><div class="card-head"><h2>Character Frequencies and Huffman Codes</h2></div><div id="vizTable"></div></div>
+</section>
+    </main>
+  </div>
+</div>
+<div id="toasts"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

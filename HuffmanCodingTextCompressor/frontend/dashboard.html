@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard | HCTC - Huffman Coding Text Compressor</title>
+<meta name="description" content="Compress Text. Save Space. Preserve Data. Huffman Coding powered by a Java backend.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="dashboard">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+
+<section class="stats">
+  <div class="glass stat  reveal"><div class="ic" data-ico="file"></div><div class="v" id="statFiles">0</div><div class="l">Total Text Files Processed</div></div>
+  <div class="glass stat c2 reveal"><div class="ic" data-ico="database"></div><div class="v" id="statOrig">0</div><div class="l">Total Original Text Size</div></div>
+  <div class="glass stat c3 reveal"><div class="ic" data-ico="compress"></div><div class="v" id="statComp">0</div><div class="l">Total Compressed Size</div></div>
+  <div class="glass stat c4 reveal"><div class="ic" data-ico="zap"></div><div class="v" id="statSaved">0</div><div class="l">Total Space Saved</div></div>
+</section>
+<section class="grid-2">
+  <div class="glass card"><div class="card-head"><h2>Original vs Compressed Size</h2><span class="muted">last 7 compressions</span></div><div id="chartBar"></div></div>
+  <div class="glass card"><div class="card-head"><h2>Storage Breakdown</h2></div><div id="chartDonut"></div></div>
+</section>
+<section class="grid-eq" style="margin-top:22px">
+  <div class="glass card"><div class="card-head"><h2>Compression % Trend</h2></div><div id="chartLine"></div></div>
+  <div class="glass card"><div class="card-head"><h2>Compression Statistics</h2></div><div class="tiles" id="statTiles"></div></div>
+</section>
+<section class="glass card" style="margin-top:22px">
+  <div class="card-head"><h2>Recent Compression History</h2><div class="spacer"></div><a class="btn btn-ghost btn-sm" href="history.html">View all</a><a class="btn btn-primary btn-sm" href="compressor.html">New compression</a></div>
+  <div id="recent"></div>
+</section>
+    </main>
+  </div>
+</div>
+<div id="toasts"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

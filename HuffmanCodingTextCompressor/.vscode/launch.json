@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run HCTC Server",
+      "request": "launch",
+      "mainClass": "Main",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "type": "java",
+      "name": "Run Self-Test",
+      "request": "launch",
+      "mainClass": "HuffmanSelfTest",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
